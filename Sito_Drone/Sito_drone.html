@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DroneStore - Vendita Droni</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER: logo + carrello -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">🚁</span>
+            <span class="logo-text">DroneStore</span>
+        </div>
+
+        <nav class="nav">
+            <a href="#hero">Home</a>
+            <a href="#prodotti">Droni</a>
+            <a href="#info">Perché noi</a>
+        </nav>
+
+        <div class="cart">
+            <span>Carrello:</span>
+            <span id="cart-count">0</span> articoli -
+            <span id="cart-total">€ 0.00</span>
+        </div>
+    </header>
+
+    <!-- SEZIONE HERO: titolo + testo + bottone -->
+    <section id="hero" class="hero">
+        <div class="hero-text">
+            <h1>Scopri i migliori droni per ogni esigenza</h1>
+            <p>
+                Droni professionali e per il tempo libero, con spedizione rapida e assistenza dedicata.
+            </p>
+            <button id="cta-btn" class="btn-primary">
+                Scopri i droni in offerta
+            </button>
+        </div>
+        <div class="hero-image">
+            <!-- Immagine dimostrativa, può essere sostituita con una reale -->
+            <div class="hero-placeholder">
+                Immagine drone
+            </div>
+        </div>
+    </section>
+
+    <!-- SEZIONE PRODOTTI -->
+    <main>
+        <section id="prodotti" class="products-section">
+            <h2>I nostri droni</h2>
+            <p class="section-subtitle">
+                Selezione base di droni per iniziare: clicca su "Aggiungi al carrello" per simulare un acquisto.
+            </p>
+
+            <div class="products-grid">
+                <!-- Card prodotto 1 -->
+                <article class="product-card">
+                    <div class="product-image">Drone Base</div>
+                    <h3>Drone Starter</h3>
+                    <p class="product-desc">
+                        Ideale per chi inizia: stabile, facile da pilotare, con videocamera HD.
+                    </p>
+                    <p class="product-price" data-price="199.99">€ 199,99</p>
+                    <button class="btn-add-cart" data-name="Drone Starter" data-price="199.99">
+                        Aggiungi al carrello
+                    </button>
+                </article>
+
+                <!-- Card prodotto 2 -->
+                <article class="product-card">
+                    <div class="product-image">Drone Pro</div>
+                    <h3>Drone Pro 4K</h3>
+                    <p class="product-desc">
+                        Riprese 4K, autonomia avanzata e sensori ostacoli per voli professionali.
+                    </p>
+                    <p class="product-price" data-price="599.00">€ 599,00</p>
+                    <button class="btn-add-cart" data-name="Drone Pro 4K" data-price="599.00">
+                        Aggiungi al carrello
+                    </button>
+                </article>
+
+                <!-- Card prodotto 3 -->
+                <article class="product-card">
+                    <div class="product-image">Mini Drone</div>
+                    <h3>Mini Drone Travel</h3>
+                    <p class="product-desc">
+                        Compatto, pieghevole e perfetto da portare in viaggio, con stabilizzazione.
+                    </p>
+                    <p class="product-price" data-price="299.50">€ 299,50</p>
+                    <button class="btn-add-cart" data-name="Mini Drone Travel" data-price="299.50">
+                        Aggiungi al carrello
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SEZIONE INFO / PERCHÉ NOI -->
+        <section id="info" class="info-section">
+            <h2>Perché scegliere DroneStore?</h2>
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Supporto dedicato</h3>
+                    <p>Ti aiutiamo a scegliere il drone giusto e a configurarlo al meglio.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Spedizione rapida</h3>
+                    <p>Consegna in 24/48h su tutto il territorio nazionale.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Garanzia ufficiale</h3>
+                    <p>Prodotti coperti da garanzia europea e assistenza post-vendita.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 DroneStore - Sito demo HTML/CSS/JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
